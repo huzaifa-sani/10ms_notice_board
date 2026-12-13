@@ -23,14 +23,10 @@ class AppScreenLayout extends StatelessWidget {
     final colors = context.colors;
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
-    // Use a subtle premium gradient for dark mode, or solid/subtle for light mode.
     final decoration = BoxDecoration(
       gradient: isDark
           ? LinearGradient(
-              colors: [
-                colors.background,
-                colors.bACKGROUND_darkCard,
-              ],
+              colors: [colors.background, colors.bACKGROUND_darkCard],
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
             )
