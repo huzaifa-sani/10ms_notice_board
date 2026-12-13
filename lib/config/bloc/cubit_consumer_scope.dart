@@ -1,8 +1,3 @@
-/*
- * @Author: Km Muzahid
- * @Date: 2026-01-07 12:29:06
- * @Email: km.muzahid@gmail.com
- */
 import 'package:cubit_template/config/bloc/safe_cubit.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

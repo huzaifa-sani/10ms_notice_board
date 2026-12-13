@@ -1,8 +1,3 @@
-/*
- * @Author: Km Muzahid
- * @Date: 2026-01-07 12:29:06
- * @Email: km.muzahid@gmail.com
- */
 
 // “Which course are you more excited to play?”
 String _domain = 'http://34.206.78.7:5000';

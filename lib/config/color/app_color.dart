@@ -1,10 +1,5 @@
 // ignore_for_file: overridden_fields, non_constant_identifier_names, library_private_types_in_public_api, unused_field, constant_identifier_names
 
-/*
- * @Author: Km Muzahid
- * @Date: 2026-01-07 14:20:59
- * @Email: km.muzahid@gmail.com
- */
 import 'package:material_ui/material_ui.dart';
 
 extension AppColorsX on BuildContext {

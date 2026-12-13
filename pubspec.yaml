@@ -65,6 +65,7 @@ flutter:
   assets:
     - assets/images/
     - assets/icon/
+    - assets/mock/notices.json
 
   # fonts:
   #   - family: PlayfairDisplay
