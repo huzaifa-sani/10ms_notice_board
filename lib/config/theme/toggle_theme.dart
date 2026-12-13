@@ -1,8 +1,3 @@
-/*
- * @Author: Km Muzahid
- * @Date: 2026-02-25 15:17:12
- * @Email: km.muzahid@gmail.com
- */
 import 'package:cubit_template/config/bloc/cubit_scope_value.dart';
 import 'package:cubit_template/config/theme/cubit/theme_cubit.dart';
 import 'package:material_ui/material_ui.dart';
