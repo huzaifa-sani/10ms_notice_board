@@ -1,4 +1,5 @@
 import 'package:cubit_template/config/color/app_color.dart';
+import 'package:cubit_template/config/theme/notice_palette.dart';
 import 'package:material_ui/material_ui.dart';
 
 String fontFamily = 'Inter';
@@ -59,7 +60,12 @@ ThemeData commonThemeData(ThemeColor appColor) => ThemeData(
 
     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
   ),
-  extensions: [appColor],
+  extensions: [
+    appColor,
+    identical(appColor, ThemeColor.dark)
+        ? NoticePalette.dark
+        : NoticePalette.light,
+  ],
   appBarTheme: const AppBarTheme(surfaceTintColor: Colors.transparent),
   colorScheme: ColorScheme.fromSeed(
     seedColor: appColor.pRIMARY_brandClr,

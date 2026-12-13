@@ -2,7 +2,7 @@ import 'package:cubit_template/config/bloc/safe_cubit.dart';
 import 'package:material_ui/material_ui.dart';
 
 class ThemeCubit extends SafeCubit<ThemeMode> {
-  ThemeCubit() : super(ThemeMode.dark);
+  ThemeCubit() : super(ThemeMode.light);
 
   void toggleTheme() {
     if (state == ThemeMode.dark) {

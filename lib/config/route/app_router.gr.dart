@@ -10,27 +10,25 @@
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 
-import 'package:auto_route/auto_route.dart' as _i7;
-import 'package:cubit_template/features/auth/screens/login_screen.dart' as _i3;
-import 'package:cubit_template/features/auth/screens/reset_password_screen.dart'
-    as _i4;
-import 'package:cubit_template/features/auth/screens/signup_screen.dart' as _i5;
+import 'package:auto_route/auto_route.dart' as _i5;
 import 'package:cubit_template/features/home/home_screen.dart' as _i1;
-import 'package:cubit_template/features/info/cubit/info_state.dart' as _i9;
+import 'package:cubit_template/features/info/cubit/info_state.dart' as _i7;
 import 'package:cubit_template/features/info/screens/info_screen.dart' as _i2;
+import 'package:cubit_template/features/notice/presentation/screens/notice_screen.dart'
+    as _i3;
 import 'package:cubit_template/features/splash/screens/splash_screen.dart'
-    as _i6;
-import 'package:material_ui/material_ui.dart' as _i8;
+    as _i4;
+import 'package:material_ui/material_ui.dart' as _i6;
 
 /// generated route for
 /// [_i1.HomeScreen]
-class HomeRoute extends _i7.PageRouteInfo<void> {
-  const HomeRoute({List<_i7.PageRouteInfo>? children})
+class HomeRoute extends _i5.PageRouteInfo<void> {
+  const HomeRoute({List<_i5.PageRouteInfo>? children})
     : super(HomeRoute.name, initialChildren: children);
 
   static const String name = 'HomeRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i5.PageInfo page = _i5.PageInfo(
     name,
     builder: (data) {
       return const _i1.HomeScreen();
@@ -40,11 +38,11 @@ class HomeRoute extends _i7.PageRouteInfo<void> {
 
 /// generated route for
 /// [_i2.InfoScreen]
-class InfoRoute extends _i7.PageRouteInfo<InfoRouteArgs> {
+class InfoRoute extends _i5.PageRouteInfo<InfoRouteArgs> {
   InfoRoute({
-    _i8.Key? key,
-    required _i9.InfoType type,
-    List<_i7.PageRouteInfo>? children,
+    _i6.Key? key,
+    required _i7.InfoType type,
+    List<_i5.PageRouteInfo>? children,
   }) : super(
          InfoRoute.name,
          args: InfoRouteArgs(key: key, type: type),
@@ -53,7 +51,7 @@ class InfoRoute extends _i7.PageRouteInfo<InfoRouteArgs> {
 
   static const String name = 'InfoRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i5.PageInfo page = _i5.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<InfoRouteArgs>();
@@ -65,9 +63,9 @@ class InfoRoute extends _i7.PageRouteInfo<InfoRouteArgs> {
 class InfoRouteArgs {
   const InfoRouteArgs({this.key, required this.type});
 
-  final _i8.Key? key;
+  final _i6.Key? key;
 
-  final _i9.InfoType type;
+  final _i7.InfoType type;
 
   @override
   String toString() {
@@ -86,65 +84,33 @@ class InfoRouteArgs {
 }
 
 /// generated route for
-/// [_i3.LoginScreen]
-class LoginRoute extends _i7.PageRouteInfo<void> {
-  const LoginRoute({List<_i7.PageRouteInfo>? children})
-    : super(LoginRoute.name, initialChildren: children);
+/// [_i3.NoticeScreen]
+class NoticeRoute extends _i5.PageRouteInfo<void> {
+  const NoticeRoute({List<_i5.PageRouteInfo>? children})
+    : super(NoticeRoute.name, initialChildren: children);
 
-  static const String name = 'LoginRoute';
+  static const String name = 'NoticeRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i5.PageInfo page = _i5.PageInfo(
     name,
     builder: (data) {
-      return const _i3.LoginScreen();
+      return const _i3.NoticeScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i4.ResetPasswordScreen]
-class ResetPasswordRoute extends _i7.PageRouteInfo<void> {
-  const ResetPasswordRoute({List<_i7.PageRouteInfo>? children})
-    : super(ResetPasswordRoute.name, initialChildren: children);
-
-  static const String name = 'ResetPasswordRoute';
-
-  static _i7.PageInfo page = _i7.PageInfo(
-    name,
-    builder: (data) {
-      return const _i4.ResetPasswordScreen();
-    },
-  );
-}
-
-/// generated route for
-/// [_i5.SignUpScreen]
-class SignUpRoute extends _i7.PageRouteInfo<void> {
-  const SignUpRoute({List<_i7.PageRouteInfo>? children})
-    : super(SignUpRoute.name, initialChildren: children);
-
-  static const String name = 'SignUpRoute';
-
-  static _i7.PageInfo page = _i7.PageInfo(
-    name,
-    builder: (data) {
-      return const _i5.SignUpScreen();
-    },
-  );
-}
-
-/// generated route for
-/// [_i6.SplashScreen]
-class SplashRoute extends _i7.PageRouteInfo<void> {
-  const SplashRoute({List<_i7.PageRouteInfo>? children})
+/// [_i4.SplashScreen]
+class SplashRoute extends _i5.PageRouteInfo<void> {
+  const SplashRoute({List<_i5.PageRouteInfo>? children})
     : super(SplashRoute.name, initialChildren: children);
 
   static const String name = 'SplashRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i5.PageInfo page = _i5.PageInfo(
     name,
     builder: (data) {
-      return const _i6.SplashScreen();
+      return const _i4.SplashScreen();
     },
   );
 }

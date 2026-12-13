@@ -1,8 +1,7 @@
 import 'package:auto_route/annotations.dart';
 import 'package:core_kit/core_kit_internal.dart';
 import 'package:cubit_template/config/color/app_color.dart';
-import 'package:cubit_template/config/core_kit/core_kit_config.dart';
-import 'package:cubit_template/features/auth/widgets/app_screen_layout.dart'; 
+import 'package:cubit_template/widgets/app_screen_layout.dart'; 
 import 'package:material_ui/material_ui.dart';
 
 @RoutePage()
@@ -18,24 +17,6 @@ class HomeScreen extends StatelessWidget {
         title: 'Workspace',
         disableBack: true,
         hideBack: true,
-        appbarConfig: CkAppBarConfig(
-          actions: [
-            Padding(
-              padding: EdgeInsets.symmetric(vertical: 8.h),
-              child: CkButton(
-                titleText: 'Logout',
-                buttonRadius: 20.w,
-                buttonColor: colors.sTATUS_error.withValues(alpha: 0.15),
-                titleColor: colors.sTATUS_error,
-                titleSize: 12,
-                titleWeight: FontWeight.w600,
-                onTap: () {
-                  ckAuth.logout();
-                },
-              ),
-            ),
-          ],
-        ),
       ),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -80,9 +61,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           4.height,
                           CkText(
-                            text: ckAuth.profile != null
-                                ? 'Active Session'
-                                : 'Guest User',
+                            text: 'Notice board',
                             fontSize: 18,
                             fontWeight: FontWeight.w700,
                             textColor: colors.tEXT_white,
@@ -105,7 +84,7 @@ class HomeScreen extends StatelessWidget {
                 ),
                 8.height,
                 CkText(
-                  text: '${ckAuth.profile}',
+                  text: 'Notices open on launch.',
                   fontSize: 13,
                   fontWeight: FontWeight.w400,
                   textColor: colors.tEXT_subDark,
