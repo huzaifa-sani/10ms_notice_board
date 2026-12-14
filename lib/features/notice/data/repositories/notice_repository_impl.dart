@@ -1,7 +1,7 @@
-import 'package:cubit_template/features/notice/data/datasources/notice_mock_source.dart';
-import 'package:cubit_template/features/notice/domain/entities/notice.dart';
-import 'package:cubit_template/features/notice/domain/entities/notice_failure.dart';
-import 'package:cubit_template/features/notice/domain/repositories/notice_repository.dart';
+import 'package:ten_ms_notice_board/features/notice/data/datasources/notice_mock_source.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice_failure.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/repositories/notice_repository.dart';
 
 class NoticeRepositoryImpl implements NoticeRepository {
   NoticeRepositoryImpl(this._source);

@@ -1,5 +1,5 @@
 import 'package:core_kit/core_kit.dart';
-import 'package:cubit_template/config/theme/notice_palette.dart';
+import 'package:ten_ms_notice_board/config/theme/notice_palette.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NoticeSkeleton extends StatelessWidget {

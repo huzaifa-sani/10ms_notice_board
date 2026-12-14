@@ -1,5 +1,5 @@
-import 'package:cubit_template/features/notice/domain/entities/notice.dart';
-import 'package:cubit_template/features/notice/presentation/cubit/notice_state.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/cubit/notice_state.dart';
 
 /// English and Bangla copy for the notice board. Widgets never hard-code it.
 class NoticeCopy {

@@ -1,7 +1,7 @@
 import 'package:auto_route/annotations.dart';
 import 'package:core_kit/core_kit_internal.dart';
-import 'package:cubit_template/config/color/app_color.dart';
-import 'package:cubit_template/widgets/app_screen_layout.dart'; 
+import 'package:ten_ms_notice_board/config/color/app_color.dart';
+import 'package:ten_ms_notice_board/widgets/app_screen_layout.dart'; 
 import 'package:material_ui/material_ui.dart';
 
 @RoutePage()

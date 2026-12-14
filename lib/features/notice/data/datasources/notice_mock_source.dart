@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:cubit_template/features/notice/data/datasources/notice_read_store.dart';
-import 'package:cubit_template/features/notice/data/models/notice_model.dart';
-import 'package:cubit_template/features/notice/domain/entities/notice_failure.dart';
+import 'package:ten_ms_notice_board/features/notice/data/datasources/notice_read_store.dart';
+import 'package:ten_ms_notice_board/features/notice/data/models/notice_model.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice_failure.dart';
 import 'package:flutter/services.dart';
 
 /// List load stays on screen long enough to see the skeleton.

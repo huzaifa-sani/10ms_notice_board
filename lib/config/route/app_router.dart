@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:cubit_template/config/route/app_router.gr.dart';
+import 'package:ten_ms_notice_board/config/route/app_router.gr.dart';
 
 final appRouter = AppRouter();
 

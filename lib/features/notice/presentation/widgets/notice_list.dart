@@ -1,10 +1,10 @@
 import 'package:core_kit/core_kit.dart';
-import 'package:cubit_template/config/theme/notice_palette.dart';
-import 'package:cubit_template/features/notice/domain/entities/notice.dart';
-import 'package:cubit_template/features/notice/presentation/cubit/notice_state.dart';
-import 'package:cubit_template/features/notice/presentation/widgets/notice_card.dart';
-import 'package:cubit_template/features/notice/presentation/widgets/notice_copy.dart';
-import 'package:cubit_template/features/notice/presentation/widgets/notice_status_view.dart';
+import 'package:ten_ms_notice_board/config/theme/notice_palette.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/cubit/notice_state.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/widgets/notice_card.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/widgets/notice_copy.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/widgets/notice_status_view.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NoticeList extends StatelessWidget {

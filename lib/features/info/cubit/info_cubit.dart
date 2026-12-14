@@ -1,6 +1,6 @@
-import 'package:cubit_template/config/bloc/safe_cubit.dart';
-import 'package:cubit_template/features/info/cubit/info_state.dart';
-import 'package:cubit_template/features/info/repository/info_repository.dart';
+import 'package:ten_ms_notice_board/config/bloc/safe_cubit.dart';
+import 'package:ten_ms_notice_board/features/info/cubit/info_state.dart';
+import 'package:ten_ms_notice_board/features/info/repository/info_repository.dart';
 import 'package:get_it/get_it.dart';
 
 class InfoCubit extends SafeCubit<InfoState> {

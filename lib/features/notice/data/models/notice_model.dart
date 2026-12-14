@@ -1,4 +1,4 @@
-import 'package:cubit_template/features/notice/domain/entities/notice.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice.dart';
 
 class NoticeModel {
   const NoticeModel({

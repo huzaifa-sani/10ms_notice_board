@@ -1,5 +1,5 @@
-import 'package:cubit_template/config/color/app_color.dart';
-import 'package:cubit_template/config/theme/notice_palette.dart';
+import 'package:ten_ms_notice_board/config/color/app_color.dart';
+import 'package:ten_ms_notice_board/config/theme/notice_palette.dart';
 import 'package:material_ui/material_ui.dart';
 
 String fontFamily = 'Inter';

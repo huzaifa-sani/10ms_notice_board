@@ -1,10 +1,10 @@
 import 'package:core_kit/core_kit_internal.dart';
-import 'package:cubit_template/config/color/app_color.dart';
-import 'package:cubit_template/config/route/app_router.dart';
-import 'package:cubit_template/config/route/app_router_observer.dart';
-import 'package:cubit_template/config/theme/cubit/theme_cubit.dart';
-import 'package:cubit_template/config/theme/custom_theme.dart';
-import 'package:cubit_template/config/core_kit/core_kit_config.dart';
+import 'package:ten_ms_notice_board/config/color/app_color.dart';
+import 'package:ten_ms_notice_board/config/route/app_router.dart';
+import 'package:ten_ms_notice_board/config/route/app_router_observer.dart';
+import 'package:ten_ms_notice_board/config/theme/cubit/theme_cubit.dart';
+import 'package:ten_ms_notice_board/config/theme/custom_theme.dart';
+import 'package:ten_ms_notice_board/config/core_kit/core_kit_config.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

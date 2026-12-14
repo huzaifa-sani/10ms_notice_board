@@ -1,8 +1,8 @@
-import 'package:cubit_template/config/bloc/safe_cubit.dart';
-import 'package:cubit_template/features/notice/domain/entities/notice.dart';
-import 'package:cubit_template/features/notice/domain/entities/notice_failure.dart';
-import 'package:cubit_template/features/notice/domain/repositories/notice_repository.dart';
-import 'package:cubit_template/features/notice/presentation/cubit/notice_state.dart';
+import 'package:ten_ms_notice_board/config/bloc/safe_cubit.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/entities/notice_failure.dart';
+import 'package:ten_ms_notice_board/features/notice/domain/repositories/notice_repository.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/cubit/notice_state.dart';
 
 class NoticeCubit extends SafeCubit<NoticeBoardState> {
   NoticeCubit(this._repository) : super(const NoticeBoardState());

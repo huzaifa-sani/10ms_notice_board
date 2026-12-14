@@ -11,12 +11,12 @@
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 
 import 'package:auto_route/auto_route.dart' as _i5;
-import 'package:cubit_template/features/home/home_screen.dart' as _i1;
-import 'package:cubit_template/features/info/cubit/info_state.dart' as _i7;
-import 'package:cubit_template/features/info/screens/info_screen.dart' as _i2;
-import 'package:cubit_template/features/notice/presentation/screens/notice_screen.dart'
+import 'package:ten_ms_notice_board/features/home/home_screen.dart' as _i1;
+import 'package:ten_ms_notice_board/features/info/cubit/info_state.dart' as _i7;
+import 'package:ten_ms_notice_board/features/info/screens/info_screen.dart' as _i2;
+import 'package:ten_ms_notice_board/features/notice/presentation/screens/notice_screen.dart'
     as _i3;
-import 'package:cubit_template/features/splash/screens/splash_screen.dart'
+import 'package:ten_ms_notice_board/features/splash/screens/splash_screen.dart'
     as _i4;
 import 'package:material_ui/material_ui.dart' as _i6;
 

@@ -1,8 +1,8 @@
 import 'package:core_kit/core_kit.dart';
-import 'package:cubit_template/config/theme/notice_palette.dart';
-import 'package:cubit_template/features/notice/presentation/cubit/notice_state.dart';
-import 'package:cubit_template/features/notice/presentation/widgets/notice_copy.dart';
-import 'package:cubit_template/features/notice/presentation/widgets/notice_filter_bar.dart';
+import 'package:ten_ms_notice_board/config/theme/notice_palette.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/cubit/notice_state.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/widgets/notice_copy.dart';
+import 'package:ten_ms_notice_board/features/notice/presentation/widgets/notice_filter_bar.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NoticeHeader extends StatelessWidget {

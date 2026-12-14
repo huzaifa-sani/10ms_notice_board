@@ -1,4 +1,4 @@
-import 'package:cubit_template/config/bloc/safe_cubit.dart';
+import 'package:ten_ms_notice_board/config/bloc/safe_cubit.dart';
 
 class SplashCubit extends SafeCubit<bool> {
   SplashCubit() : super(false);

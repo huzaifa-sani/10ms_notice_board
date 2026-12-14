@@ -1,8 +1,8 @@
 import 'package:auto_route/annotations.dart';
 import 'package:core_kit/core_kit_internal.dart';
-import 'package:cubit_template/config/bloc/cubit_scope.dart';
-import 'package:cubit_template/features/info/cubit/info_cubit.dart';
-import 'package:cubit_template/features/info/cubit/info_state.dart';
+import 'package:ten_ms_notice_board/config/bloc/cubit_scope.dart';
+import 'package:ten_ms_notice_board/features/info/cubit/info_cubit.dart';
+import 'package:ten_ms_notice_board/features/info/cubit/info_state.dart';
 import 'package:material_ui/material_ui.dart';
 
 @RoutePage()
