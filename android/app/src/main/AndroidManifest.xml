@@ -1,23 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-<!-- Camera -->
-    <uses-permission android:name="android.permission.CAMERA" />
-
-    <!-- Photos / Media -->
-    <!-- Android 13+ (API 33+) -->
-    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
-    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
-    <!-- Android 12 and below -->
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" 
-                     android:maxSdkVersion="32" />
-
-    <!-- Microphone -->
-    <!-- <uses-permission android:name="android.permission.RECORD_AUDIO" /> -->
-
-    <!-- Location -->
-    <!-- <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> -->
     <application
-        android:label="cubit_template"
+        android:label="10MS Notice Board"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
